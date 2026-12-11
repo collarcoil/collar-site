@@ -77,3 +77,9 @@ footer.site .wrap { display: flex; gap: 14px; flex-wrap: wrap; }
 footer.site a { color: var(--muted); }
 
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
+
+/* Hebrew pages (he/): Heebo, the app's Hebrew face. The Latin brand name and
+   any English words fall through to the Latin faces. */
+html[lang="he"] body { font-family: "Heebo", "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Hebrew", sans-serif; }
+html[lang="he"] h1, html[lang="he"] h2, html[lang="he"] h3 { font-family: "Heebo", "Bricolage Grotesque", system-ui, sans-serif; letter-spacing: 0; }
+html[lang="he"] .brand { font-family: "Bricolage Grotesque", system-ui, sans-serif; }
